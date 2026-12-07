@@ -16,6 +16,7 @@ import { ThumbHinglishTranscript } from "./thumb-hinglish-transcript";
 import { ThumbAccountHandover } from "./thumb-account-handover";
 import { ThumbQuietAccount } from "./thumb-quiet-account";
 import { ThumbAskBeforeCall } from "./thumb-ask-before-call";
+import { ThumbPaymentDueRing } from "./thumb-payment-due-ring";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -42,7 +43,8 @@ export type ThumbKey =
   | "hinglish-transcript"
   | "account-handover"
   | "quiet-account"
-  | "ask-before-call";
+  | "ask-before-call"
+  | "payment-due-ring";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -62,6 +64,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "account-handover": ThumbAccountHandover,
   "quiet-account": ThumbQuietAccount,
   "ask-before-call": ThumbAskBeforeCall,
+  "payment-due-ring": ThumbPaymentDueRing,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
