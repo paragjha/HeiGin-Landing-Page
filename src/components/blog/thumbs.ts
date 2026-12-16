@@ -24,6 +24,7 @@ import { ThumbNextStepShortlist } from "./thumb-next-step-shortlist";
 import { ThumbQualificationStamp } from "./thumb-qualification-stamp";
 import { ThumbObjectionThread } from "./thumb-objection-thread";
 import { ThumbEmailTimeline } from "./thumb-email-timeline";
+import { ThumbCycleCalendar } from "./thumb-cycle-calendar";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -58,7 +59,8 @@ export type ThumbKey =
   | "next-step-shortlist"
   | "qualification-stamp"
   | "objection-thread"
-  | "email-timeline";
+  | "email-timeline"
+  | "cycle-calendar";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -86,6 +88,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "qualification-stamp": ThumbQualificationStamp,
   "objection-thread": ThumbObjectionThread,
   "email-timeline": ThumbEmailTimeline,
+  "cycle-calendar": ThumbCycleCalendar,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
