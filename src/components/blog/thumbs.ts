@@ -28,6 +28,7 @@ import { ThumbCycleCalendar } from "./thumb-cycle-calendar";
 import { ThumbExpansionMap } from "./thumb-expansion-map";
 import { ThumbWarmingSteps } from "./thumb-warming-steps";
 import { ThumbSourceMerge } from "./thumb-source-merge";
+import { ThumbFunnelSteps } from "./thumb-funnel-steps";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -66,7 +67,8 @@ export type ThumbKey =
   | "cycle-calendar"
   | "expansion-map"
   | "warming-steps"
-  | "source-merge";
+  | "source-merge"
+  | "funnel-steps";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -98,6 +100,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "expansion-map": ThumbExpansionMap,
   "warming-steps": ThumbWarmingSteps,
   "source-merge": ThumbSourceMerge,
+  "funnel-steps": ThumbFunnelSteps,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
