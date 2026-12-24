@@ -32,6 +32,7 @@ import { ThumbFunnelSteps } from "./thumb-funnel-steps";
 import { ThumbBuyerTree } from "./thumb-buyer-tree";
 import { ThumbExpoCardStack } from "./thumb-expo-card-stack";
 import { ThumbReplySorter } from "./thumb-reply-sorter";
+import { ThumbAgentRepVenn } from "./thumb-agent-rep-venn";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -74,7 +75,8 @@ export type ThumbKey =
   | "funnel-steps"
   | "buyer-tree"
   | "expo-card-stack"
-  | "reply-sorter";
+  | "reply-sorter"
+  | "agent-rep-venn";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -110,6 +112,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "buyer-tree": ThumbBuyerTree,
   "expo-card-stack": ThumbExpoCardStack,
   "reply-sorter": ThumbReplySorter,
+  "agent-rep-venn": ThumbAgentRepVenn,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
