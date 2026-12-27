@@ -35,6 +35,7 @@ import { ThumbReplySorter } from "./thumb-reply-sorter";
 import { ThumbAgentRepVenn } from "./thumb-agent-rep-venn";
 import { ThumbReviewScatter } from "./thumb-review-scatter";
 import { ThumbTabCollapse } from "./thumb-tab-collapse";
+import { ThumbPlaybookSpread } from "./thumb-playbook-spread";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -80,7 +81,8 @@ export type ThumbKey =
   | "reply-sorter"
   | "agent-rep-venn"
   | "review-scatter"
-  | "tab-collapse";
+  | "tab-collapse"
+  | "playbook-spread";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -119,6 +121,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "agent-rep-venn": ThumbAgentRepVenn,
   "review-scatter": ThumbReviewScatter,
   "tab-collapse": ThumbTabCollapse,
+  "playbook-spread": ThumbPlaybookSpread,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
