@@ -39,6 +39,7 @@ import { ThumbPlaybookSpread } from "./thumb-playbook-spread";
 import { ThumbFlashcardFlip } from "./thumb-flashcard-flip";
 import { ThumbIcpBullseye } from "./thumb-icp-bullseye";
 import { ThumbBidGauge } from "./thumb-bid-gauge";
+import { ThumbPlanSwimlanes } from "./thumb-plan-swimlanes";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -88,7 +89,8 @@ export type ThumbKey =
   | "playbook-spread"
   | "flashcard-flip"
   | "icp-bullseye"
-  | "bid-gauge";
+  | "bid-gauge"
+  | "plan-swimlanes";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -131,6 +133,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "flashcard-flip": ThumbFlashcardFlip,
   "icp-bullseye": ThumbIcpBullseye,
   "bid-gauge": ThumbBidGauge,
+  "plan-swimlanes": ThumbPlanSwimlanes,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
