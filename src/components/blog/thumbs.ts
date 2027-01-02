@@ -41,6 +41,7 @@ import { ThumbIcpBullseye } from "./thumb-icp-bullseye";
 import { ThumbBidGauge } from "./thumb-bid-gauge";
 import { ThumbPlanSwimlanes } from "./thumb-plan-swimlanes";
 import { ThumbKeyAccountSeats } from "./thumb-key-account-seats";
+import { ThumbWeekDonut } from "./thumb-week-donut";
 
 /**
  * Registry mapping a blog post's `thumb` frontmatter value to its coded
@@ -92,7 +93,8 @@ export type ThumbKey =
   | "icp-bullseye"
   | "bid-gauge"
   | "plan-swimlanes"
-  | "key-account-seats";
+  | "key-account-seats"
+  | "week-donut";
 
 export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark" }>> = {
   "agentic-crm": ThumbAgenticCrm,
@@ -137,6 +139,7 @@ export const blogThumbs: Record<ThumbKey, ComponentType<{ tone?: "light" | "dark
   "bid-gauge": ThumbBidGauge,
   "plan-swimlanes": ThumbPlanSwimlanes,
   "key-account-seats": ThumbKeyAccountSeats,
+  "week-donut": ThumbWeekDonut,
 };
 
 export function isThumbKey(value: unknown): value is ThumbKey {
